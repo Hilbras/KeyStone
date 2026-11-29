@@ -36,7 +36,8 @@ Keystone takes the third path:
 
 ## Read next
 
-- [`docs/BLUEPRINT.md`](docs/BLUEPRINT.md) — architecture, data model, crypto spec, threat model, phase plan
+- [`docs/BLUEPRINT.md`](docs/BLUEPRINT.md) — architecture, data model, crypto spec, threat model, decision log
+- [`docs/PLAN.md`](docs/PLAN.md) — implementation plan: workstreams, task-level breakdown, gates, critical path, migration
 
 ## License
 
