@@ -1,0 +1,39 @@
+# --- Go ---
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+*.prof
+/vendor/  # uncommented by release tasks only; see docs/BLUEPRINT.md §16
+
+# --- Node / TS SDK ---
+node_modules/
+.pnpm-store/
+*.tsbuildinfo
+.svelte-kit/
+.astro/
+.nuxt/
+.output/
+coverage/
+.turbo/
+
+# --- Local environment & secrets (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+age.key
+keystone.yaml.local
+
+# --- Editors / OS ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+.DS_Store
+*.swp
